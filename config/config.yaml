@@ -1,0 +1,15 @@
+# config/config.yaml
+
+# 数据库配置信息
+db:
+  host: "127.0.0.1"
+  user: "root"          # 填你的账号
+  password: "123456"    # 填你的密码
+  db_name: "mini_shop_db"
+  port: 3307
+  charset: "utf8mb4"
+
+# 接口域名配置 (方便以后切换环境)
+
+# host: "https://httpbin.org"
+host: "http://localhost:81/"
